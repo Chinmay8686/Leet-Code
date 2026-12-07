@@ -1,4 +1,4 @@
-# [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/submissions/2211769246/)
+# [4. Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/submissions/2211776440/)
 
 ![Difficulty: Hard](https://img.shields.io/badge/Difficulty-Hard-red?style=flat-square)
 ![Language: python3](https://img.shields.io/badge/Language-python3-blue?style=flat-square)
