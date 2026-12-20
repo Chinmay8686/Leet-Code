@@ -1,9 +1,7 @@
-# [338. Counting Bits](https://leetcode.com/problems/counting-bits/submissions/2219853658/)
+# [338. Counting Bits](https://leetcode.com/problems/counting-bits/)
 
 ![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=flat-square)
 ![Language: python3](https://img.shields.io/badge/Language-python3-blue?style=flat-square)
-![Runtime](https://img.shields.io/badge/Runtime-N%2FA-success?style=flat-square)
-![Memory](https://img.shields.io/badge/Memory-N%2FA-informational?style=flat-square)
 
 
 ### Topics
@@ -52,4 +50,4 @@ Do not solve it with built-in functions (i.e., like `__builtin_popcount` in C++)
 
 ---
 
-*Solved on Dec 18, 2026 using **LeetCommit**.*
+*Solved on Dec 20, 2026 using **LeetCommit**.*
